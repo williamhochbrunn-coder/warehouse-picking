@@ -1,0 +1,10 @@
+All comparisons use the first and only solver attempt per published pair, 101 rounds.
+First all medium, then both large classes. No selection after observing outcomes.
+Primary comparison is F1. Also compare drivable control distances.
+Class summaries use mean 101-round distance, pooled distance per item,
+mean outstanding orders and pooled final age distributions. Report all individual pairs.
+Every order still present at age 12 is mandatory. Final age is measured after round 100.
+Test set seeds 20261219 through 20261223. Only development seed 1789.
+policy.json rows give trials per round, aging weight, location weight, initial temperature,
+growth sample count, rank refresh count, volume weight, and tournament percentage.
+Common fixed policy PRNG seed 1701. No time stops. One single-threaded solver per job.
