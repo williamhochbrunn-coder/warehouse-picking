@@ -1,5 +1,4 @@
 #!/bin/sh
+# Needs Apple clang on a Mac with an Arm (Apple) chip.
 set -eu
-export TMPDIR="$PWD/.build"
-mkdir -p "$TMPDIR"
-clang++ -std=c++20 -O3 -Wall -Wextra -Wno-unqualified-std-cast-call -fmodules-cache-path="$TMPDIR" multi.cpp -o multi
+clang++ -std=c++20 -O3 -mcpu=native -ffp-contract=off -Wall -Wextra -Wno-sign-compare -o pick src/main.cpp

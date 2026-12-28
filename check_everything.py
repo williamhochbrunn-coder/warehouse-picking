@@ -2,6 +2,7 @@
 
 It does not run our solver. It answers one question: are the plans valid, and are
 the distances what we say they are?   Run: python check_everything.py
+Add --all to score the 40 one-round plans made with more computing time as well.
 """
 import concurrent.futures as cf, csv, gzip, hashlib, json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
@@ -32,9 +33,9 @@ def make_many(row):
 def score(job):
     kind, row = job
     from verify import verify
-    if kind == 'single':
+    if kind != 'many':
         key = f"{row['class']}-1-{row['index']}"; data = WORK / f'{key}.bin'
-        theirs = int(row['best_published']); plan = HERE / 'single-round/plans' / f'{key}.jsonl.gz'; rounds = 1
+        theirs = int(row['best_published']); plan = HERE / 'single-round' / ('plans' if kind == 'single' else 'plans-more-time') / f'{key}.jsonl.gz'; rounds = 1
     else:
         key = f"{row['class']}-{row['seed']}"; data = make_many(row)
         theirs = int(row['best_published']); plan = HERE / 'many-rounds/plans' / f'{key}.jsonl.gz'; rounds = 101
@@ -57,10 +58,12 @@ if __name__ == '__main__':
         print('Building the public tests...', flush=True)
         list(ex.map(make_single, dict.fromkeys(r['class'] for r in single)))
         bad = wins = 0
-        for kind, key, theirs, ours, err in ex.map(score, [('single', r) for r in single] + [('many', r) for r in many]):
+        jobs = [('single', r) for r in single] + [('many', r) for r in many]
+        if '--all' in sys.argv: jobs += [('more time', r) for r in single]
+        for kind, key, theirs, ours, err in ex.map(score, jobs):
             if err: bad += 1; print(f'{key:32} PROBLEM: {err}', flush=True); continue
             wins += ours < theirs
             print(f'{key:32} published {theirs:>11,}   ours {ours:>11,}   {100 * (ours / theirs - 1):+.2f}%', flush=True)
-    total = len(single) + len(many)
+    total = len(jobs)
     print(f'\n{wins} of {total} plans are valid and walk less than the best published result we found.')
     sys.exit(0 if wins == total and not bad else 1)
