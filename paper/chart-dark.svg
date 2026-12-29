@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800"
+ role="img" aria-labelledby="title details" font-family="Arial, Helvetica, Liberation Sans, sans-serif"
+ fill="#f1f4f7" style="font-variant-numeric:lining-nums">
+<title id="title">On 70 out of 70 public tests, the plans need less walking than the best published result I found, by 21.9% on average.</title>
+<desc id="details">Each figure covers five tests: 40 one-round tests and 30 with 101 rounds, each run once. Warehouse, One round, 101 rounds in a row Medium, 17.2%, 17.6% Medium, bigger batches, 17.6%, 20.6% Medium, 10 zones, 21.8%, 22.1% Medium, 3 zones, 22.7%, 24.0% Large, 20.5%, 18.3% Large, bigger batches, 23.6%, not published Large, 10 zones, 29.3%, 21.9% Large, 3 zones, 29.5%, not published</desc>
+<rect width="1600" height="800" fill="#0d1117"/>
+<g font-family="Georgia, Times New Roman, Liberation Serif, serif">
+<text x="36" y="53" font-size="48" font-weight="400" fill="#f1f4f7" text-anchor="start">On 70 out of 70 public tests, the plans need less walking</text>
+<text x="36" y="106" font-size="48" font-weight="400" fill="#f1f4f7" text-anchor="start">than the best published result I found, by 21.9% on average.</text>
+</g>
+<text x="36" y="153" font-size="29" font-weight="400" fill="#b0c0cd" text-anchor="start">Less walking than the best published result, by kind of warehouse</text>
+<text x="36" y="211" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="start">Warehouse</text>
+<text x="36" y="268" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Medium</text>
+<text x="36" y="322" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Medium, bigger batches</text>
+<text x="36" y="376" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Medium, 10 zones</text>
+<text x="36" y="430" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Medium, 3 zones</text>
+<text x="36" y="502" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Large</text>
+<text x="36" y="556" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Large, bigger batches</text>
+<text x="36" y="610" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Large, 10 zones</text>
+<text x="36" y="664" font-size="31" font-weight="400" fill="#f1f4f7" text-anchor="start">Large, 3 zones</text>
+<g id="series-1">
+<text x="460" y="211" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="start">One round</text>
+<path d="M574 230v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M574 284v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M574 338v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M574 392v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M574 464v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M574 518v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M574 572v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M574 626v54" stroke="#768c9e" stroke-width="2"/>
+<text x="574" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">0%</text>
+<path d="M704 230v54" stroke="#36414d" stroke-width="2"/>
+<path d="M704 284v54" stroke="#36414d" stroke-width="2"/>
+<path d="M704 338v54" stroke="#36414d" stroke-width="2"/>
+<path d="M704 392v54" stroke="#36414d" stroke-width="2"/>
+<path d="M704 464v54" stroke="#36414d" stroke-width="2"/>
+<path d="M704 518v54" stroke="#36414d" stroke-width="2"/>
+<path d="M704 572v54" stroke="#36414d" stroke-width="2"/>
+<path d="M704 626v54" stroke="#36414d" stroke-width="2"/>
+<text x="704" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">10%</text>
+<path d="M834 230v54" stroke="#36414d" stroke-width="2"/>
+<path d="M834 284v54" stroke="#36414d" stroke-width="2"/>
+<path d="M834 338v54" stroke="#36414d" stroke-width="2"/>
+<path d="M834 392v54" stroke="#36414d" stroke-width="2"/>
+<path d="M834 464v54" stroke="#36414d" stroke-width="2"/>
+<path d="M834 518v54" stroke="#36414d" stroke-width="2"/>
+<path d="M834 572v54" stroke="#36414d" stroke-width="2"/>
+<path d="M834 626v54" stroke="#36414d" stroke-width="2"/>
+<text x="834" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">20%</text>
+<path d="M964 230v54" stroke="#36414d" stroke-width="2"/>
+<path d="M964 284v54" stroke="#36414d" stroke-width="2"/>
+<path d="M964 338v54" stroke="#36414d" stroke-width="2"/>
+<path d="M964 392v54" stroke="#36414d" stroke-width="2"/>
+<path d="M964 464v54" stroke="#36414d" stroke-width="2"/>
+<path d="M964 518v54" stroke="#36414d" stroke-width="2"/>
+<path d="M964 572v54" stroke="#36414d" stroke-width="2"/>
+<path d="M964 626v54" stroke="#36414d" stroke-width="2"/>
+<text x="964" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">30%</text>
+<g id="cell-1-0">
+<text x="551" y="268" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">17.2%</text>
+<rect x="574" y="246" width="223.6" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-1-1">
+<text x="551" y="322" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">17.6%</text>
+<rect x="574" y="300" width="228.8" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-1-2">
+<text x="551" y="376" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">21.8%</text>
+<rect x="574" y="354" width="283.4" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-1-3">
+<text x="551" y="430" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">22.7%</text>
+<rect x="574" y="408" width="295.1" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-1-4">
+<text x="551" y="502" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">20.5%</text>
+<rect x="574" y="480" width="266.5" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-1-5">
+<text x="551" y="556" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">23.6%</text>
+<rect x="574" y="534" width="306.8" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-1-6">
+<text x="551" y="610" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">29.3%</text>
+<rect x="574" y="588" width="380.9" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-1-7">
+<text x="551" y="664" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">29.5%</text>
+<rect x="574" y="642" width="383.5" height="22" fill="#83bbde"/>
+</g>
+</g>
+<g id="series-2">
+<text x="1054" y="211" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="start">101 rounds in a row</text>
+<path d="M1168 230v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M1168 284v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M1168 338v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M1168 392v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M1168 464v54" stroke="#768c9e" stroke-width="2"/>
+<path d="M1168 572v54" stroke="#768c9e" stroke-width="2"/>
+<text x="1168" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">0%</text>
+<path d="M1298 230v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1298 284v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1298 338v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1298 392v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1298 464v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1298 572v54" stroke="#36414d" stroke-width="2"/>
+<text x="1298" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">10%</text>
+<path d="M1428 230v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1428 284v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1428 338v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1428 392v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1428 464v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1428 572v54" stroke="#36414d" stroke-width="2"/>
+<text x="1428" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">20%</text>
+<path d="M1558 230v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1558 284v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1558 338v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1558 392v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1558 464v54" stroke="#36414d" stroke-width="2"/>
+<path d="M1558 572v54" stroke="#36414d" stroke-width="2"/>
+<text x="1558" y="711" font-size="26" font-weight="400" fill="#b0c0cd" text-anchor="middle">30%</text>
+<g id="cell-2-0">
+<text x="1145" y="268" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">17.6%</text>
+<rect x="1168" y="246" width="228.8" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-2-1">
+<text x="1145" y="322" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">20.6%</text>
+<rect x="1168" y="300" width="267.8" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-2-2">
+<text x="1145" y="376" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">22.1%</text>
+<rect x="1168" y="354" width="287.3" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-2-3">
+<text x="1145" y="430" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">24.0%</text>
+<rect x="1168" y="408" width="312" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-2-4">
+<text x="1145" y="502" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">18.3%</text>
+<rect x="1168" y="480" width="237.9" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-2-5">
+<text x="1054" y="555" font-size="29" font-weight="400" fill="#b0c0cd" text-anchor="start">not published</text>
+</g>
+<g id="cell-2-6">
+<text x="1145" y="610" font-size="32" font-weight="700" fill="#f1f4f7" text-anchor="end">21.9%</text>
+<rect x="1168" y="588" width="284.7" height="22" fill="#83bbde"/>
+</g>
+<g id="cell-2-7">
+<text x="1054" y="663" font-size="29" font-weight="400" fill="#b0c0cd" text-anchor="start">not published</text>
+</g>
+</g>
+<text x="36" y="775" font-size="29" font-weight="400" fill="#b0c0cd" text-anchor="start">Each figure covers five tests: 40 one-round tests and 30 with 101 rounds, each run once.</text>
+</svg>

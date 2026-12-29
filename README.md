@@ -8,6 +8,13 @@ I'm William Hochbrunn. I directed this work, and I work with frontier AI models 
 
 The published result to beat is F1, the method in Przemysław Lepiarz's [FR-0003 study](https://doi.org/10.5281/zenodo.25506010) (Futuriti Research, December 21, 2026).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="paper/chart-dark.svg">
+  <img src="paper/chart.svg" width="800" alt="Bar chart of how much less walking the plans need than the best published result, by kind of warehouse: 17.2% to 29.5% for one round and 17.6% to 24.0% for 101 rounds. The table under Results has every figure.">
+</picture>
+
+**The paper:** [six pages](paper/paper.pdf), with a [supplement](paper/supplement.pdf) that has the full method, tables and proof.
+
 ## The problem
 
 An online store has thousands of orders waiting, and the same product often sits on several shelves. Someone has to decide which orders go out next, which ones to pick together, which shelf each item comes from, and the path to walk.
@@ -92,7 +99,7 @@ Then a separate Claude Fable 5.2 session, which had built neither program, tried
 
 ## Limits
 
-**More computing.** The 101-round program took 8 to 46 times F1's computing time, and most of its lead comes from that: a lighter setting at about F1's time walked 8.5% less than F1 on the 60 new tests, against 20.9%. One round takes 4 to 16 times F1's time, and we have no one-round result at F1's time.
+**More computing.** The 101-round program took 8 to 46 times F1's computing time, and most of its lead comes from that: a lighter setting at about F1's time walked 8.5% less than F1 on the 60 new tests, against 20.9%. One round takes 4 to 16 times F1's time, and we have no one-round result at F1's time. In later tests, version 1 was given about as much computing time as version 2. Version 2 still walked less on all 14 tests, by 6.3% on average, not 15.5%.
 
 **The time allowance.** On our Mac the 101-round program also stays inside the study's allowance. The study's laptop is slower, and we have not tested there.
 
@@ -103,6 +110,8 @@ Then a separate Claude Fable 5.2 session, which had built neither program, tried
 **Stray one-item orders.** The generator leaves at most one in a test, and the 60 tests held 21. Seven waited longer than under F1, seven shorter and seven the same, and in three medium types their average was longer. Read strictly, they miss the judging rule that no order size may wait longer on average than under F1. I accepted the program knowing that. Orders of 2 to 6 items waited less on average in every type.
 
 **The judge changed the program.** The rules (`many-rounds/protocol.md`) were fixed before any judging seed was drawn, but entries were judged one after another, not together as planned. An earlier build passed on walking and service, but it was just over the limit on computing time and capped orders differently in the first round. The judge cut its search by 10%, removed that cap, froze the program and drew new seeds, knowing the earlier build's results. The results of the two entries judged before it (v5 and v6), and the seeds they ran on, are in `new-tests/earlier-results.csv` and `earlier-seeds.json`. The one-round program was not judged on new tests.
+
+**It counts its own rounds.** The judging rules bar a program from using the round number. The 101-round program is never sent it, but it keeps its own count, to know how long each order has waited and to set up its copies of F1 at the start. Read strictly, that breaks the rule. The count doesn't tell the program when a run will end.
 
 **Six warehouse types, one computer.** The 101-round program has settings only for the benchmark's six types, tuned on warehouses from the same generator, and stops with an error on any other. It builds only on an Arm computer, and everything was tested on one Apple M5 Max. The saved plans can be checked on any computer.
 
